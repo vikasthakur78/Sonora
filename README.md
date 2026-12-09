@@ -81,3 +81,6 @@ Built on PODIUM's, Last\Wave's, BitChord's and NewPipe's work, Media3, Coil and 
 ## Connect
 
 - **Instagram:** [@sacredglowai](https://www.instagram.com/sacredglowai)
+<img width="1080" height="2222" alt="Screenshot_20261209_213211_Sonora" src="https://github.com/user-attachments/assets/79c4d881-d2a7-40cf-8295-8c1ee194d475" />
+<img width="1080" height="2222" alt="Screenshot_20261209_213200_Sonora" src="https://github.com/user-attachments/assets/3004d482-cb8d-4c77-a246-1cc12e4d6a26" />
+<img width="1080" height="2222" alt="Screenshot_20261209_213041_Sonora" src="https://github.com/user-attachments/assets/bdf9001d-7aa0-44ae-b293-de3afbd892e7" />
