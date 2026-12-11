@@ -96,11 +96,6 @@ Built on PODIUM's, Last\Wave's, BitChord's and NewPipe's work, Media3, Coil and 
 
 - **Instagram:** [@sacredglowai](https://www.instagram.com/sacredglowai)
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/5d4396dc-4a6d-454c-b787-58b0a13117ec
 
 ## Run Locally
 
