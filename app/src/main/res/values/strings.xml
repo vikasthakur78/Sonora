@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sonora</string>
+    <string name="tagline_spatial">Spatial Sound, Crafted Around You</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_subtitle">Save your playlists and favorites, and tune playback with the Studio Equalizer.</string>
+    <string name="nav_listen_now">Listen</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_search">Discover</string>
+    <string name="nav_profile">Profile</string>
+    <string name="create_playlist">New Playlist</string>
+    <string name="add_to_playlist">Add to Playlist</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="about_app_version_title">Sonora1.0</string>
+    <string name="about_credits_description">Free software under the GNU GPL v3. Built on PODIUM\'s, Last\\Wave\'s, BitChord\'s and NewPipe\'s work, Media3, Coil and Kyant\'s Backdrop; set in Pinyon Script, EB Garamond, Montserrat and JetBrains Mono.</string>
+    <string name="about_instagram_title">INSTAGRAM</string>
+    <string name="about_instagram_handle">\@sacredglowai</string>
+    <string name="about_instagram_content_description">Open Instagram profile \@sacredglowai</string>
+    <string name="about_instagram_url">https://www.instagram.com/sacredglowai</string>
+</resources>
