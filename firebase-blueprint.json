@@ -1,0 +1,90 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated listener profile and playback preferences.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the user." },
+        "displayName": { "type": "string", "description": "Display name shown in profile." },
+        "photoUrl": { "type": "string", "description": "Optional profile avatar URL." },
+        "offlineModeEnabled": { "type": "boolean", "description": "Whether playback is restricted to downloaded tracks." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp of profile creation." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp of last profile update." }
+      },
+      "required": ["userId", "displayName", "offlineModeEnabled", "createdAt", "updatedAt"]
+    },
+    "SyncedPlaylist": {
+      "title": "SyncedPlaylist",
+      "description": "User-created or imported playlist synchronized in real time across sessions.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "title": { "type": "string", "description": "Playlist title." },
+        "description": { "type": "string", "description": "Playlist subtitle or mood note." },
+        "coverKey": { "type": "string", "description": "Cover artwork key." },
+        "trackIds": { "type": "array", "description": "Ordered list of track IDs (max 100)." },
+        "trackCount": { "type": "integer", "description": "Number of tracks in trackIds." },
+        "sourcePlatform": { "type": "string", "description": "Optional source platform (YOUTUBE or SPOTIFY)." },
+        "sourceUrl": { "type": "string", "description": "Optional external playlist URL." },
+        "artworkUrl": { "type": "string", "description": "Optional external playlist cover image URL." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp of creation." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp of last modification." }
+      },
+      "required": ["userId", "title", "description", "coverKey", "trackIds", "trackCount", "createdAt", "updatedAt"]
+    },
+    "ImportedTrack": {
+      "title": "ImportedTrack",
+      "description": "Track metadata imported from YouTube or Spotify playlists and synced to user's library.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "trackId": { "type": "string", "description": "Deterministic external track identifier." },
+        "sourcePlatform": { "type": "string", "description": "YOUTUBE or SPOTIFY." },
+        "title": { "type": "string", "description": "Track title." },
+        "artist": { "type": "string", "description": "Track artist or channel name." },
+        "album": { "type": "string", "description": "Album or playlist origin." },
+        "artworkUrl": { "type": "string", "description": "Remote thumbnail or album cover URL." },
+        "externalUrl": { "type": "string", "description": "Link to track on YouTube or Spotify." },
+        "previewUrl": { "type": "string", "description": "Optional direct audio preview URL." },
+        "durationMs": { "type": "integer", "description": "Duration in milliseconds." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp of import." }
+      },
+      "required": ["userId", "trackId", "sourcePlatform", "title", "artist", "album", "artworkUrl", "externalUrl", "durationMs", "createdAt"]
+    },
+    "LikedTrack": {
+      "title": "LikedTrack",
+      "description": "User favorite track synced in real time.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "trackId": { "type": "string", "description": "Catalog track ID." },
+        "title": { "type": "string", "description": "Track title." },
+        "artist": { "type": "string", "description": "Track artist." },
+        "album": { "type": "string", "description": "Track album." },
+        "coverKey": { "type": "string", "description": "Artwork key." },
+        "durationMs": { "type": "integer", "description": "Duration in milliseconds." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp when liked." }
+      },
+      "required": ["userId", "trackId", "title", "artist", "album", "coverKey", "durationMs", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile and offline preference document."
+    },
+    "/users/{userId}/playlists/{playlistId}": {
+      "schema": { "$ref": "#/entities/SyncedPlaylist" },
+      "description": "User playlists synced in real time."
+    },
+    "/users/{userId}/importedTracks/{trackId}": {
+      "schema": { "$ref": "#/entities/ImportedTrack" },
+      "description": "Imported YouTube and Spotify track metadata synced in real time."
+    },
+    "/users/{userId}/likedTracks/{trackId}": {
+      "schema": { "$ref": "#/entities/LikedTrack" },
+      "description": "User favorite tracks synced in real time."
+    }
+  }
+}
