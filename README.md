@@ -1,4 +1,5 @@
 #SONORA
+
 <img width="144" height="144" alt="ic_launcher" src="https://github.com/user-attachments/assets/7e65b55d-f417-4dd1-970a-e2e6e6d0acfd" />
 
 *sonora 1.0** is an open-source Android music player built with Kotlin, Jetpack Compose, and Media3—featuring direct YouTube Music streaming, local device library playback, synchronized lyrics, official music video support, a studio equalizer, and a custom optical **Liquid Glass** Material 3 interface.
