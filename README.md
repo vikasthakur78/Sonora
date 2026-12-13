@@ -84,7 +84,7 @@ Built on PODIUM's, Last\Wave's, BitChord's and NewPipe's work, Media3, Coil and 
 ## screenshots
 <img width="1080" height="2400" alt="screenshot_2" src="https://github.com/user-attachments/assets/1525ef20-95a8-41fb-bbda-bc81f6b4f5cf" />
 
-<img width="1080" height="2400" alt="screenshot_3" src="https://github.com/user-attachments/assets/ffe4e2eb-fea1-4e9e-b4c2-a69a3975cd18" />
+<img width="1080" height="2222" alt="Screenshot_20261213_132738_Sonora" src="https://github.com/user-attachments/assets/9ba5df7d-ac76-4405-88b4-8a376d88f439" />
 
 <img width="1080" height="2400" alt="screenshot_4" src="https://github.com/user-attachments/assets/1417666a-bf31-4596-a919-38876c9025ef" />
 
