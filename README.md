@@ -90,6 +90,7 @@ Built on PODIUM's, Last\Wave's, BitChord's and NewPipe's work, Media3, Coil and 
 
 <img width="1080" height="2400" alt="screenshot_5" src="https://github.com/user-attachments/assets/4fd3680b-e795-410d-ade2-a6a98df2eebb" />
 
+<img width="1080" height="2222" alt="Screenshot_20261213_133231_Sonora" src="https://github.com/user-attachments/assets/ff31f5d3-2369-4208-800a-282bb2c61412" />
 
 <img width="1080" height="2400" alt="screenshot_1" src="https://github.com/user-attachments/assets/bf30f2b8-2771-455f-93be-260c8bfce189" />
 
